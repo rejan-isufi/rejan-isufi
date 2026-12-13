@@ -13,6 +13,20 @@ I'm a second-year B.Sc. student at the Canadian Institute of Technology (CIT), d
 | [Customer Data Cleaning](https://github.com/rejan-isufi/customer-data-cleaning) | Data validation, missing-value handling, deduplication and reproducible preprocessing | Python, pandas, Jupyter |
 | [Cyber Notes — Personal Website](https://github.com/rejan-isufi/personal-portofolio) | Responsive static website, searchable educational notes and web development fundamentals | HTML, CSS, JavaScript |
 
+## Data Science & AI learning portfolio
+
+Five AI-assisted starter projects to run, understand, test and extend independently. Implementation is available; end-to-end validation and real-data evaluation are pending.
+
+| Project | Skills demonstrated in the starter implementation |
+| --- | --- |
+| [Retail Sales Dashboard](https://github.com/rejan-isufi/rejan-isufi/tree/main/projects/retail-sales-dashboard) | pandas, Streamlit, Plotly, business analytics |
+| [Customer Churn Prediction](https://github.com/rejan-isufi/rejan-isufi/tree/main/projects/customer-churn-prediction) | scikit-learn, classification, cross-validation |
+| [Automated Weather Data Pipeline](https://github.com/rejan-isufi/rejan-isufi/tree/main/projects/automated-weather-data-pipeline) | APIs, ETL, SQLAlchemy, SQL databases |
+| [AI Document Assistant](https://github.com/rejan-isufi/rejan-isufi/tree/main/projects/ai-document-assistant) | local LLMs, embeddings, PDF retrieval, RAG |
+| [Sales Demand Forecasting](https://github.com/rejan-isufi/rejan-isufi/tree/main/projects/sales-demand-forecasting) | time-series features, regression, chronological evaluation |
+
+[Setup instructions, datasets and learning guide](https://github.com/rejan-isufi/rejan-isufi/tree/main/projects)
+
 ## Technical skills
 
 - **Programming:** Python; Java (learning)
