@@ -1,48 +1,64 @@
-# Rejan Isufi
+# Hi, I'm Rejan Isufi
 
-**Data Science & Artificial Intelligence student | Tirana, Albania**
+**Data Science & AI Student | Data Analytics · Machine Learning · Data Engineering**
 
-I'm a second-year B.Sc. student at the Canadian Institute of Technology (CIT), developing practical skills in Python, data analytics and machine learning. I'm interested in turning raw data into useful insights and building reliable, understandable software.
+Tirana, Albania · Canadian Institute of Technology (CIT)
 
-[LinkedIn](https://www.linkedin.com/in/rejan-isufi-00a8b9444) · [Personal website](https://rejanisufi.uk) · [Email](mailto:rejan.isufi@cit.edu.al)
+[LinkedIn](https://www.linkedin.com/in/rejan-isufi-00a8b9444) · [Personal Website](https://rejanisufi.uk) · [Email](mailto:rejan.isufi@cit.edu.al)
 
-## Featured projects
+---
 
-| Project | What it demonstrates | Tools |
-| --- | --- | --- |
-| [Customer Data Cleaning](https://github.com/rejan-isufi/customer-data-cleaning) | Data validation, missing-value handling, deduplication and reproducible preprocessing | Python, pandas, Jupyter |
-| [Cyber Notes — Personal Website](https://github.com/rejan-isufi/personal-portofolio) | Responsive static website, searchable educational notes and web development fundamentals | HTML, CSS, JavaScript |
+## About Me
 
-## Data Science & AI learning portfolio
+I'm a second-year B.Sc. Data Science & Artificial Intelligence student at CIT, interested in transforming raw data into useful insights and developing practical, reliable software.
 
-Five AI-assisted learning projects, organized as standalone repositories. Source code and basic automated tests are available; real-data evaluation and end-to-end validation are ongoing learning goals.
+My current focus is building end-to-end data applications, strengthening my Python and SQL skills, and applying machine learning to real-world problems. I'm preparing for internship and junior opportunities in data analytics, data engineering and AI.
 
-| Project | Skills demonstrated in the starter implementation |
-| --- | --- |
-| [Retail Sales Dashboard](https://github.com/rejan-isufi/retail-sales-dashboard) | pandas, Streamlit, Plotly, business analytics |
-| [Customer Churn Prediction](https://github.com/rejan-isufi/customer-churn-prediction) | scikit-learn, classification, cross-validation |
-| [Automated Weather Data Pipeline](https://github.com/rejan-isufi/automated-weather-data-pipeline) | APIs, ETL, SQLAlchemy, SQL databases |
-| [AI Document Assistant](https://github.com/rejan-isufi/ai-document-assistant) | local LLMs, embeddings, PDF retrieval, RAG |
-| [Sales Demand Forecasting](https://github.com/rejan-isufi/sales-demand-forecasting) | time-series features, regression, chronological evaluation |
+## Project Portfolio
 
-Each project has its own source code, installation guide, dependency list and automated smoke-test workflow. See the individual repositories for details, limitations and test status.
+| Project | Domain | Technologies |
+| :--- | :--- | :--- |
+| [Retail Sales Dashboard](https://github.com/rejan-isufi/retail-sales-dashboard) | Business intelligence, interactive sales analysis and reporting | Python, pandas, Streamlit, Plotly |
+| [Customer Churn Prediction](https://github.com/rejan-isufi/customer-churn-prediction) | Classification, model selection and customer retention analysis | Python, scikit-learn, pandas |
+| [Automated Weather Data Pipeline](https://github.com/rejan-isufi/automated-weather-data-pipeline) | API integration, ETL and database storage | Python, SQLAlchemy, SQLite, PostgreSQL |
+| [AI Document Assistant](https://github.com/rejan-isufi/ai-document-assistant) | PDF question answering, semantic retrieval and local generative AI | Python, Ollama, RAG, Streamlit |
+| [Sales Demand Forecasting](https://github.com/rejan-isufi/sales-demand-forecasting) | Time-series features, regression and forecasting evaluation | Python, scikit-learn, Plotly |
+| [Customer Data Cleaning](https://github.com/rejan-isufi/customer-data-cleaning) | Data quality, missing-value handling and preprocessing | Python, pandas, Jupyter |
+| [Cyber Notes — Personal Website](https://github.com/rejan-isufi/personal-portofolio) | Responsive web development and educational cybersecurity notes | HTML, CSS, JavaScript |
 
-## Technical skills
+The five newer data and AI applications are AI-assisted learning projects. Each has its own source code, setup guide, dependencies and automated smoke-test workflow. I use them to develop practical skills; independent improvements, real-data evaluation and comprehensive validation remain ongoing goals.
 
-- **Programming:** Python; Java (learning)
-- **Data:** pandas, data cleaning, exploratory data analysis and preprocessing
-- **Machine learning:** learning supervised and unsupervised learning with scikit-learn
-- **Deep learning:** exploring neural networks with PyTorch
-- **Web development:** HTML, CSS, JavaScript
-- **Networking:** network protocols and security fundamentals
+## Technical Skills & Learning Areas
 
-## Education & certificates
+| Area | Tools and concepts |
+| :--- | :--- |
+| Programming | Python, Java (learning) |
+| Data analysis | pandas, NumPy, data cleaning, exploratory data analysis |
+| Visualization & applications | Plotly, Streamlit, Jupyter Notebook |
+| Databases & data engineering | SQL, SQLite, PostgreSQL, REST APIs, ETL (developing) |
+| Machine learning | scikit-learn, classification, regression, model evaluation (developing) |
+| Artificial intelligence | PyTorch, local LLMs, embeddings, RAG (exploring) |
+| Web development | HTML, CSS, JavaScript |
+| Development tools | Git, GitHub, VS Code |
+| Networking | Network protocols and security fundamentals |
 
-- B.Sc. Data Science & AI — Canadian Institute of Technology (in progress)
+## Education & Certifications
+
+**B.Sc. Data Science & Artificial Intelligence**  
+Canadian Institute of Technology (CIT), Albania — in progress
+
 - Python certificate
 - Networking certificate
 
-## Current focus
+## Current Focus
 
-Building end-to-end projects in data analytics and machine learning, improving software engineering practices, and preparing for internship opportunities in data and AI.
+- Strengthening Python, SQL and data engineering fundamentals.
+- Testing and extending portfolio applications with real datasets.
+- Improving reproducibility, documentation and software testing.
+- Preparing for internships and early-career opportunities in data and AI.
 
+---
+
+## Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/rejan-isufi-00a8b9444) · [Website](https://rejanisufi.uk) · [Email](mailto:rejan.isufi@cit.edu.al)
