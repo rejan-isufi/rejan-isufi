@@ -15,17 +15,17 @@ I'm a second-year B.Sc. student at the Canadian Institute of Technology (CIT), d
 
 ## Data Science & AI learning portfolio
 
-Five AI-assisted starter projects to run, understand, test and extend independently. Implementation is available; end-to-end validation and real-data evaluation are pending.
+Five AI-assisted learning projects, organized as standalone repositories. Source code and basic automated tests are available; real-data evaluation and end-to-end validation are ongoing learning goals.
 
 | Project | Skills demonstrated in the starter implementation |
 | --- | --- |
-| [Retail Sales Dashboard](https://github.com/rejan-isufi/rejan-isufi/tree/main/projects/retail-sales-dashboard) | pandas, Streamlit, Plotly, business analytics |
-| [Customer Churn Prediction](https://github.com/rejan-isufi/rejan-isufi/tree/main/projects/customer-churn-prediction) | scikit-learn, classification, cross-validation |
-| [Automated Weather Data Pipeline](https://github.com/rejan-isufi/rejan-isufi/tree/main/projects/automated-weather-data-pipeline) | APIs, ETL, SQLAlchemy, SQL databases |
-| [AI Document Assistant](https://github.com/rejan-isufi/rejan-isufi/tree/main/projects/ai-document-assistant) | local LLMs, embeddings, PDF retrieval, RAG |
-| [Sales Demand Forecasting](https://github.com/rejan-isufi/rejan-isufi/tree/main/projects/sales-demand-forecasting) | time-series features, regression, chronological evaluation |
+| [Retail Sales Dashboard](https://github.com/rejan-isufi/retail-sales-dashboard) | pandas, Streamlit, Plotly, business analytics |
+| [Customer Churn Prediction](https://github.com/rejan-isufi/customer-churn-prediction) | scikit-learn, classification, cross-validation |
+| [Automated Weather Data Pipeline](https://github.com/rejan-isufi/automated-weather-data-pipeline) | APIs, ETL, SQLAlchemy, SQL databases |
+| [AI Document Assistant](https://github.com/rejan-isufi/ai-document-assistant) | local LLMs, embeddings, PDF retrieval, RAG |
+| [Sales Demand Forecasting](https://github.com/rejan-isufi/sales-demand-forecasting) | time-series features, regression, chronological evaluation |
 
-[Setup instructions, datasets and learning guide](https://github.com/rejan-isufi/rejan-isufi/tree/main/projects)
+Each project has its own source code, installation guide, dependency list and automated smoke-test workflow. See the individual repositories for details, limitations and test status.
 
 ## Technical skills
 
