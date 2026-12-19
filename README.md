@@ -4,7 +4,7 @@
 
 Tirana, Albania · Canadian Institute of Technology (CIT)
 
-[LinkedIn](https://www.linkedin.com/in/rejan-isufi-00a8b9444) · [Personal Website](https://rejanisufi.uk) · [Email](mailto:rejan.isufi@cit.edu.al)
+[LinkedIn](https://www.linkedin.com/in/rejan-isufi-00a8b9444) · [Personal Portfolio](https://portfolio.rejanisufi.uk) · [Personal Website](https://rejanisufi.uk) · [Email](mailto:rejan.isufi@cit.edu.al)
 
 ---
 
@@ -61,4 +61,4 @@ Canadian Institute of Technology (CIT), Albania — in progress
 
 ## Connect With Me
 
-[LinkedIn](https://www.linkedin.com/in/rejan-isufi-00a8b9444) · [Website](https://rejanisufi.uk) · [Email](mailto:rejan.isufi@cit.edu.al)
+[LinkedIn](https://www.linkedin.com/in/rejan-isufi-00a8b9444) · [Personal Portfolio](https://portfolio.rejanisufi.uk) · [Website](https://rejanisufi.uk) · [Email](mailto:rejan.isufi@cit.edu.al)
